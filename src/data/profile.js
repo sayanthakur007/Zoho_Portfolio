@@ -1,0 +1,63 @@
+export const profile = {
+  name: "Sayan Thakur",
+  firstName: "Sayan",
+  initials: "ST",
+  title: "Zoho Developer | Zoho CRM Consultant | Techno-Functional Developer",
+  shortTitle: "Zoho Developer & CRM Consultant",
+  valueStatement:
+    "I turn messy business processes into automated Zoho + web solutions — from lead capture to closed deal.",
+  summary:
+    "Computer Science and Business Systems graduate with hands-on experience in Zoho CRM development, low-code application development, business process automation and API integrations. Skilled in developing CRM solutions, Deluge functions, custom applications, workflow automations and third-party integrations. Experienced in implementing lead management systems, SLA-based ticketing applications, document automation and website-to-CRM integrations. Familiar with Zoho CRM, Creator, Flow, Forms, SalesIQ, Writer, Sign and WorkDrive, along with frontend technologies including HTML, CSS and JavaScript.",
+  location: "Barasat, West Bengal, India",
+  availability: "Open to Kolkata-based and remote roles",
+  availabilityShort: "Open to work",
+  email: "sayanthakur11@gmail.com",
+  phone: "+91 8420477615",
+  phoneDisplay: "+91 84204 77615",
+  whatsapp: "918420477615",
+  github: "https://github.com/sayanthakur007",
+  githubHandle: "sayanthakur007",
+  linkedin: "https://www.linkedin.com/in/sayan-thakur-98458a242/",
+  linkedinHandle: "sayan-thakur-98458a242",
+  portfolioOld: "https://sayan07portfolio.netlify.app",
+  resumePath: "/resume.pdf",
+  education: {
+    school: "Narula Institute of Technology, Kolkata",
+    degree: "B.Tech – Computer Science and Business Systems",
+    period: "2021 – 2025",
+    graduated: "2025",
+    cgpa: "8.08",
+    higherSecondary: {
+      school: "Purba Barasat Adarsha Bidyapith",
+      degree: "Higher Secondary (WBCHSE)",
+      year: "2021",
+      score: "84.44%",
+    },
+  },
+  languages: ["Bengali", "English", "Hindi"],
+  heroStats: [
+    { value: "3", label: "End-to-end Zoho builds" },
+    { value: "9", label: "Total projects shipped" },
+    { value: "5+5", label: "Workflows + nurture emails in DidaPress" },
+    { value: "70", label: "Pt Fit/Intent qualification threshold" },
+  ],
+  keySkills: [
+    "Zoho CRM",
+    "Deluge Scripting",
+    "Zoho Creator",
+    "Zoho Flow",
+    "REST APIs & Webhooks",
+    "Blueprint & Automation",
+    "React.js",
+    "JavaScript",
+    "Python",
+  ],
+};
+
+export const navLinks = [
+  { to: "/", label: "Home" },
+  { to: "/about", label: "About" },
+  { to: "/skills", label: "Skills" },
+  { to: "/projects", label: "Projects" },
+  { to: "/contact", label: "Contact" },
+];
