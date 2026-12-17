@@ -80,10 +80,9 @@ export default function Projects() {
 
       <Reveal className="mt-8">
         <p className="rounded-2xl border t-line bg-[var(--bg-section)] p-5 text-[13px] leading-relaxed text-[var(--muted)]">
-          <strong className="text-[var(--text)]">Honesty note for recruiters:</strong> web-project
-          descriptions are kept conservative and link only to their GitHub repos. Items I
-          couldn&apos;t verify from the README are marked <strong>TODO</strong> inside each case
-          study — I&apos;d rather flag a gap than invent a feature.
+          <strong className="text-[var(--text)]">Project Transparency:</strong> Each project
+          showcases its documented functionality, technical implementation, and available source
+          code. Case studies are continuously updated as projects evolve.
         </p>
       </Reveal>
     </div>
