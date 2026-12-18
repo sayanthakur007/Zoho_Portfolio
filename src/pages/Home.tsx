@@ -238,15 +238,19 @@ export default function Home() {
           <p className="text-center text-[11px] font-bold uppercase tracking-[0.2em] text-[var(--faint)]">
             Zoho stack I ship in
           </p>
-          <div className="relative mt-4 overflow-hidden" aria-hidden="true">
-            <div className="marquee-track flex w-max gap-2.5">
-              {[...profile.keySkills, ...profile.keySkills].map((k: string, i: number) => (
-                <span
-                  key={`${k}-${i}`}
-                  className="t-chip whitespace-nowrap rounded-full px-4 py-2 text-[13px] font-semibold"
-                >
-                  {k}
-                </span>
+          <div className="marquee-viewport relative mt-4 overflow-hidden" aria-hidden="true">
+            <div className="marquee-track">
+              {[0, 1].map((dup) => (
+                <div key={dup} className="flex shrink-0 items-center gap-2.5 pr-2.5">
+                  {profile.keySkills.map((k: string) => (
+                    <span
+                      key={`${dup}-${k}`}
+                      className="t-chip whitespace-nowrap rounded-full px-4 py-2 text-[13px] font-semibold"
+                    >
+                      {k}
+                    </span>
+                  ))}
+                </div>
               ))}
             </div>
           </div>
